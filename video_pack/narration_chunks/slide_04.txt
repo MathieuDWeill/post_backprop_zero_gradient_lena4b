@@ -1,0 +1,1 @@
+Architecture. Byte tokenizer Hash channels 4B signed int8 mutable slots

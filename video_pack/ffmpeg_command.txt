@@ -1,0 +1,1 @@
+ffmpeg -y -f concat -safe 0 -i '/Users/mathieu/Project/01_Kaggle/post_backprop_zero_gradient_repo/video_pack/slides_concat.txt' -vf 'scale=1920:1080,format=yuv420p' -r 30 -t 240 '/Users/mathieu/Project/01_Kaggle/post_backprop_zero_gradient_repo/video_pack/lena4b_kaggle_video.mp4'

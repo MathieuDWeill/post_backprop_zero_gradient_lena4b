@@ -1,0 +1,1 @@
+Why No Backprop. No global activation graph No optimizer state No downstream error signal

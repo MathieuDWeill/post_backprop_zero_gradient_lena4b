@@ -1,0 +1,12 @@
+{
+  "id": "mathieuweill/lena4b-zero-gradient-local-energy",
+  "title": "LENA-4B Zero-Gradient Local Energy Memory",
+  "code_file": "notebooks/lena4b_kaggle_submission.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["the-post-backprop-challenge-zero-gradient-learning-for-efficiency"]
+}

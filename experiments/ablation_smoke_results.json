@@ -1,0 +1,102 @@
+[
+  {
+    "variant": "lena_base",
+    "train": {
+      "steps": 4096,
+      "seconds": 0.22337102890014648,
+      "mean_local_loss": 0.030805356357597274
+    },
+    "bench": {
+      "wikitext_style": {
+        "tokens": 4096,
+        "byte_perplexity_proxy": 1.0137711743856177,
+        "official": false
+      },
+      "hellaswag_piqa_style": {
+        "accuracy_proxy": 0.0,
+        "n": 3,
+        "official": false
+      },
+      "mt_bench_style_smoke": {
+        "prompt": "<|user|>Explain this algorithm in two sentences.<|assistant|>",
+        "completion": "<|user|>Explain this algorithm in two sentences.<|assistant|>\u88ef8[&\u000f#\\\u0016\fLN\u0011\t\u0001jM9H8l'@uJ.\u0016\f\u0018\"D>H|\u0004>\u0011\"-\u001ec0\u001byD&%+HFz",
+        "official": false
+      }
+    }
+  },
+  {
+    "variant": "lena_context24",
+    "train": {
+      "steps": 4096,
+      "seconds": 0.2381730079650879,
+      "mean_local_loss": 0.049621095214565245
+    },
+    "bench": {
+      "wikitext_style": {
+        "tokens": 4096,
+        "byte_perplexity_proxy": 1.0282356622266833,
+        "official": false
+      },
+      "hellaswag_piqa_style": {
+        "accuracy_proxy": 0.0,
+        "n": 3,
+        "official": false
+      },
+      "mt_bench_style_smoke": {
+        "prompt": "<|user|>Explain this algorithm in two sentences.<|assistant|>",
+        "completion": "<|user|>Explain this algorithm in two sentences.<|assistant|>\u0003 \"/}czaF\u0007d\u06f5)\u0018f\u0015B\t0\u072dzRR0\u0542(\n.)s(&~wG\u000eI\u0000M\u0012&\tu7\u02bbzE?\u001c",
+        "official": false
+      }
+    }
+  },
+  {
+    "variant": "lena_fast_step3",
+    "train": {
+      "steps": 4096,
+      "seconds": 0.22812795639038086,
+      "mean_local_loss": 0.024914093103798347
+    },
+    "bench": {
+      "wikitext_style": {
+        "tokens": 4096,
+        "byte_perplexity_proxy": 1.0197281003449967,
+        "official": false
+      },
+      "hellaswag_piqa_style": {
+        "accuracy_proxy": 0.0,
+        "n": 3,
+        "official": false
+      },
+      "mt_bench_style_smoke": {
+        "prompt": "<|user|>Explain this algorithm in two sentences.<|assistant|>",
+        "completion": "<|user|>Explain this algorithm in two sentences.<|assistant|>\u88ef8[&V\u000f0d1\u07ed\bn\u0011@%a\u07ee$\u0002vB \u01f5J&\u000b%h%hb 5G\u0005/*/\u0007;\u0505\u001d.:P\u001cWh|B\u0016\u001bi?",
+        "official": false
+      }
+    }
+  },
+  {
+    "variant": "lena_stable_decay",
+    "train": {
+      "steps": 4096,
+      "seconds": 0.23620915412902832,
+      "mean_local_loss": 0.06786495027396167
+    },
+    "bench": {
+      "wikitext_style": {
+        "tokens": 4096,
+        "byte_perplexity_proxy": 1.0212246519432133,
+        "official": false
+      },
+      "hellaswag_piqa_style": {
+        "accuracy_proxy": 0.0,
+        "n": 3,
+        "official": false
+      },
+      "mt_bench_style_smoke": {
+        "prompt": "<|user|>Explain this algorithm in two sentences.<|assistant|>",
+        "completion": "<|user|>Explain this algorithm in two sentences.<|assistant|>q$s\u07a4zT]ztlqt\u02bfw\u3f64\u07590m\u001d-e|2\b*\u0412\u0017\njH|%Dt\u0017\u001dV,=&\u0302d7h?",
+        "official": false
+      }
+    }
+  }
+]

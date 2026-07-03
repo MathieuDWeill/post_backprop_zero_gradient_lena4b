@@ -1,0 +1,1 @@
+Technical walkthrough of LENA-4B, an auditable zero-gradient research submission using local energy updates, memory-first training, and strict anti-backprop audit guards.

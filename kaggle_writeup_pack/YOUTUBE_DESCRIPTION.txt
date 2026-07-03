@@ -1,0 +1,7 @@
+LENA-4B: Auditable Zero-Gradient Local Learning for Post-Backprop AI
+
+This video walks through LENA-4B, a reproducible Kaggle research submission using local energy updates rather than global backpropagation. The official mode instantiates a 4B mutable int8 memory; the development smoke mode runs quickly for audit and reproducibility checks.
+
+GitHub: https://github.com/<username>/<repo>
+Kaggle Notebook: https://www.kaggle.com/code/<username>/<notebook>
+Kaggle Writeup: https://www.kaggle.com/competitions/the-post-backprop-challenge-zero-gradient-learning-for-efficiency/writeups/lena-4b-local-energy-no-backprop-learning

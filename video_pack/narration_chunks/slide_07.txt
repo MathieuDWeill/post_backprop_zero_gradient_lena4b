@@ -1,0 +1,1 @@
+Memory Methodology. AdamW-style training stores parameters, moments, gradients, activations Local update mutates sparse int8 cells

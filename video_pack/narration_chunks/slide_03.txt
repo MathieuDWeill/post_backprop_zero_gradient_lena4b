@@ -1,0 +1,1 @@
+Core Idea. Context + candidate token -> local addresses Positive token up, deterministic negative token down

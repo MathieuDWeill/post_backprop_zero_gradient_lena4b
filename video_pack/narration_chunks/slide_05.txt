@@ -1,0 +1,1 @@
+Local Update. q[a+] <- clip(q[a+] + eta) q[a-] <- clip(q[a-] - eta)

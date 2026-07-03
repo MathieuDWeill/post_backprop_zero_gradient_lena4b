@@ -1,0 +1,1 @@
+Auditability. Static scan Runtime guards SHA-256 manifest No checkpoint loading

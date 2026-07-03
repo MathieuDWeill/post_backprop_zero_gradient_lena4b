@@ -1,0 +1,1 @@
+Kaggle Notebook. Smoke mode runs fast Official 4B mode is explicit Scores come from executed logs

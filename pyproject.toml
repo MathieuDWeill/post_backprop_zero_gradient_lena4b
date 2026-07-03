@@ -1,0 +1,9 @@
+[project]
+name = "pbzg-lena4b"
+version = "0.1.0"
+description = "Local zero-gradient 4B associative language model hackathon scaffold"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
